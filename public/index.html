@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M K Hemanth | Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+</head>
+<body>
+<canvas id="bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none"></canvas>
+<nav><a class="logo" href="index.html">MK<b>.</b></a><div class="r"><ul><li><a href="index.html" class=on>Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="index.html#contact">Contact</a></li></ul><button id="tt" type="button" aria-label="Switch theme">☀</button></div></nav>
+<main style="position:relative;z-index:1">
+<section id="home">
+  <div class="photo"><img src="assets/images/profile.jpg" alt="Portrait of M K Hemanth" width="300" height="375"></div>
+  <p class="hi">Hello, I'm</p>
+  <h1>M K <span>Hemanth</span></h1>
+  <p class="role">Computer Science &amp; Engineering student (USN 4RA24CS054) at Rajeev Institute of Technology, Hassan. I build web apps and AI-powered projects.</p>
+  <div class="cta">
+    <a class="btn p" href="#projects">View Projects</a>
+    <a class="btn g" href="#contact">Get in touch</a>
+    <a class="btn g" href="assets/M_K_Hemanth_Resume.pdf" download="M_K_Hemanth_Resume.pdf">Download Resume ↓</a>
+  </div>
+    <span class="scroll">Scroll ↓</span>
+</section><section id="about" class="reveal">
+  <p class="tag">About</p><h2>Building ideas that actually run</h2>
+  <div class="about">
+    <div>
+      <p>I'm a CSE student at Rajeev Institute of Technology, Hassan, expecting to graduate in 2028. I enjoy turning ideas into working web apps, from clean front ends to AI features behind them.</p>
+      <p>Outside coursework I build side projects in web and app development, take part in hackathons, and am learning data science through an internship.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2028</b><span>Expected graduation</span></div>
+      <div class="stat"><b>6+</b><span>Projects built / in progress</span></div>
+      <div class="stat"><b>5</b><span>Core languages &amp; tools</span></div>
+      <div class="stat"><b>CSE</b><span>RIT Hassan</span></div>
+    </div>
+  </div>
+</section><section id="projects" class="reveal">
+  <p class="tag">Projects</p><h2>Things I've been building</h2>
+  <div class="grid">
+    <article class="proj"><div class="n">01</div><h3>Deepfake &amp; AI Image Detector</h3><p>Final-year project: upload an image and get an AI-vs-real verdict with confidence score and heat map explanation.</p><div class="t"><span>React</span><span>FastAPI</span><span>EfficientNet</span></div></article>
+    <article class="proj"><div class="n">02</div><h3>PanchSeva AI</h3><p>Team mini project: an AI-powered system to report and resolve civic problems such as roads, water, waste, hospitals and education.</p><div class="t"><span>AI</span><span>Civic Tech</span><span>Team of 4</span></div></article>
+    <article class="proj"><div class="n">03</div><h3>CivicPulse</h3><p>Smart city civic platform with a full-stack architecture built for scale.</p><div class="t"><span>Next.js</span><span>NestJS</span><span>PostgreSQL</span></div></article>
+    <article class="proj"><div class="n">04</div><h3>SuggestAI</h3><p>Multi-domain suggestion engine with separate cooking, fitness and gaming modes powered by an AI API.</p><div class="t"><span>React</span><span>Anthropic API</span></div></article>
+    <article class="proj"><div class="n">05</div><h3>Ledger</h3><p>Finance assistant chatbot with a distinctive, custom-designed front end.</p><div class="t"><span>AI Chatbot</span><span>Finance</span></div></article>
+    <article class="proj"><div class="n">06</div><h3>GDG Website Challenge</h3><p>Hackathon entry for GDG on Campus RIT Hassan: events, coordinators, admin and user panels, fully responsive.</p><div class="t"><span>Next.js</span><span>Supabase</span><span>Vercel</span></div></article>
+  </div>
+</section><section id="contact" class="reveal">
+  <p class="tag">Contact</p><h2>Let's work together</h2>
+  <p>Have a project, internship or idea in mind? Send a message or email me directly.</p>
+  <form id="cf" novalidate>
+    <input name="name" placeholder="Your name" maxlength="80" required>
+    <input name="email" type="email" placeholder="Your email" maxlength="120" required>
+    <textarea name="message" placeholder="Your message" rows="5" maxlength="2000" required></textarea>
+    <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <button class="btn p" type="submit">Send message</button>
+    <p id="cs" role="status"></p>
+  </form>
+  <a class="mail" href="mailto:mkhemanth09@gmail.com">mkhemanth09@gmail.com</a>
+  <p style="margin-bottom:22px">Rajeev Institute of Technology, Hassan, Karnataka</p>
+  <div class="links">
+    <a class="btn p" href="assets/M_K_Hemanth_Resume.pdf" download="M_K_Hemanth_Resume.pdf">Download Resume</a>
+    <a class="btn g" href="https://github.com/MKHemanth2006" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn g" href="https://www.linkedin.com/in/m-k-hemanth-627111362" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+</main>
+<footer>© 2026 M K Hemanth · Rajeev Institute of Technology, Hassan</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

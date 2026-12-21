@@ -1,0 +1,8 @@
+{
+  "name": "mk-hemanth-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website with a small Node.js backend (no dependencies)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
