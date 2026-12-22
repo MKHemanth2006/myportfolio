@@ -90,3 +90,8 @@ main>section:first-child:not(#home){padding-top:120px;padding-bottom:30px}
 table{width:100%;border-collapse:collapse;background:var(--card)}th,td{border:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top}th{width:38%;color:var(--mute);font-weight:600}
 ul.list{padding-left:20px;color:var(--mute)}
 @media print{nav,canvas,.btn,footer{display:none}.reveal{opacity:1;transform:none}}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:100}
+#toTop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:0;background:var(--acc);color:var(--on);font-size:20px;cursor:pointer;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s;z-index:50}
+#toTop.on{opacity:1;transform:none;pointer-events:auto}
+.shake{animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
